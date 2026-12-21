@@ -1,9 +1,9 @@
 # Site settings
-title: Hadron ID
-SEOTitle: Hadron ID
+title: HADRON ID
+SEOTitle: HADRON ID
 header-img: img/index_hadron2.jpg
 # email: hadron.id@gmail.com
-description: "research collaboration"
+description: "A scientific platform and network"
 keyword: "hadron"
 url: "http://hadronid.github.io"          # your host, for absolute URL
 baseurl: ""      # for example, '/blog' if your blog hosted on 'host/blog'
